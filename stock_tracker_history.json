@@ -31281,6 +31281,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-20",
+      "date_display": "November 20, 2026",
+      "benchmark": {
+        "current_price": 22617.73046875,
+        "open_price": 23592.669921875,
+        "pct_change": -4.132382881434887,
+        "volume": 12469600000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 15.800000190734863,
+            "open_price": 16.700000762939453,
+            "pct_change": -5.389224737054301,
+            "volume": 15175900
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 67.19000244140625,
+            "open_price": 67.70999908447266,
+            "pct_change": -0.7679761484233317,
+            "volume": 2882800
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.059999465942383,
+            "open_price": 29.309999465942383,
+            "pct_change": -0.8529512267323474,
+            "volume": 4015100
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.36000061035156,
+            "open_price": 33.36000061035156,
+            "pct_change": -2.9976018636213735,
+            "volume": 5798300
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.049999237060547,
+            "open_price": 18.309999465942383,
+            "pct_change": -1.4199903684620572,
+            "volume": 3309500
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.229999542236328,
+            "open_price": 11.369999885559082,
+            "pct_change": -1.2313134980816216,
+            "volume": 3597700
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.779999732971191,
+            "open_price": 9.800000190734863,
+            "pct_change": -0.20408629973885867,
+            "volume": 91300
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "DKNG",
+          "name": "DraftKings",
+          "data": {
+            "current_price": 15.800000190734863,
+            "open_price": 16.700000762939453,
+            "pct_change": -5.389224737054301,
+            "volume": 15175900
+          },
+          "search_query": "DraftKings DKNG stock drops November 20, 2026",
+          "news": {
+            "search_query": "DraftKings DKNG stock down November 20, 2026",
+            "summary": "DraftKings stock fell 5.4% on November 20, 2026, to close at $15.80, amid continued pressure following the company's November 5th guidance cut that initially sent shares down 24% in after-hours trading. The decline occurred despite a co-founder purchasing $1 million in shares that day, as the stock remained down more than 50% year-to-date. The sportsbook operator's weakened outlook, driven by increased spending on prediction markets, continued to weigh on investor sentiment two weeks after the initial earnings announcement.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.36000061035156,
+            "open_price": 33.36000061035156,
+            "pct_change": -2.9976018636213735,
+            "volume": 5798300
+          },
+          "search_query": "MGM Resorts MGM stock drops November 20, 2026",
+          "news": {
+            "search_query": "MGM Resorts MGM stock down November 20, 2026",
+            "summary": "MGM Resorts International stock fell 3.0% on November 20, 2026, to close at $32.36, pressured by reports of declining revenue driven by lower room rates in Las Vegas. The stock remained under pressure following the September collapse of Barry Diller's People Inc. bid to take the company private, which had previously sent shares down 9% when the deal faltered over complexity and debt concerns. The revenue weakness in MGM's core Las Vegas market weighed on investor sentiment despite the company hosting high-profile events like the Formula 1 Las Vegas Grand Prix.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
