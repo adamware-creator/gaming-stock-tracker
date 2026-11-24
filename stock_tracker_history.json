@@ -31390,6 +31390,147 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "date_display": "November 23, 2026",
+      "benchmark": {
+        "current_price": 23723.15625,
+        "open_price": 23745.861328125,
+        "pct_change": -0.09561699115166533,
+        "volume": 6847111000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 16.114999771118164,
+            "open_price": 15.699999809265137,
+            "pct_change": 2.643311891049329,
+            "volume": 17828609
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 67.43000030517578,
+            "open_price": 67.0999984741211,
+            "pct_change": 0.4918060187169177,
+            "volume": 1343660
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.270000457763672,
+            "open_price": 29.25,
+            "pct_change": 0.06837763338007478,
+            "volume": 3581460
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 34.334999084472656,
+            "open_price": 33.52000045776367,
+            "pct_change": 2.431380118075804,
+            "volume": 2672433
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.104999542236328,
+            "open_price": 18.440000534057617,
+            "pct_change": -1.816708145981675,
+            "volume": 1567647
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.255000114440918,
+            "open_price": 11.529999732971191,
+            "pct_change": -2.3850791404954195,
+            "volume": 3107242
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 8.65999984741211,
+            "open_price": 9.75,
+            "pct_change": -11.179488744491186,
+            "volume": 121227
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "DKNG",
+          "name": "DraftKings",
+          "data": {
+            "current_price": 16.114999771118164,
+            "open_price": 15.699999809265137,
+            "pct_change": 2.643311891049329,
+            "volume": 17828609
+          },
+          "search_query": "DraftKings DKNG stock rises November 23, 2026",
+          "news": {
+            "search_query": "DraftKings DKNG stock up November 23, 2026",
+            "summary": "DraftKings (DKNG) stock rose 2.6% on November 23, 2026, to close at $16.11, driven by technical momentum after the stock broke below its lower Bollinger Band on November 6, signaling a potential bounce from oversold conditions. The rally came as the stock attempted to recover from a 23% plunge earlier in the month following a disappointing Q3 2026 earnings report that missed revenue estimates. Despite the single-day gain, DKNG remained down 54.1% year-to-date, significantly underperforming the S&P 500's 1.9% gain.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 34.334999084472656,
+            "open_price": 33.52000045776367,
+            "pct_change": 2.431380118075804,
+            "volume": 2672433
+          },
+          "search_query": "MGM Resorts MGM stock rises November 23, 2026",
+          "news": {
+            "search_query": "MGM Resorts MGM stock up November 23, 2026",
+            "summary": "I apologize, but the web search results provided do not contain any specific information about catalysts or events that would explain why MGM Resorts stock rose 2.4% on November 23, 2026. The search results include promotional content for MGM properties, a Q2 2026 earnings announcement from July, and a September article about Barry Diller's withdrawn bid, but none directly address the November 23, 2026 stock movement or its underlying causes. Without concrete information about analyst upgrades, earnings announcements, regulatory developments, or other relevant catalysts from that specific date, I cannot write a factual news narrative explaining the stock's rise.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "RSI",
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.255000114440918,
+            "open_price": 11.529999732971191,
+            "pct_change": -2.3850791404954195,
+            "volume": 3107242
+          },
+          "search_query": "Rush Street Interactive RSI stock drops November 23, 2026",
+          "news": {
+            "search_query": "Rush Street Interactive RSI stock down November 23, 2026",
+            "summary": "I apologize, but the web search results provided do not contain specific information about catalysts or events that caused Rush Street Interactive (RSI) stock to fall 2.4% on November 23, 2026. The search results only show general pages like stock quote pages, SEC filings, and a November 3, 2026 article about the stock being down 45.7% over four weeks, but no specific news about November 23, 2026. Without concrete information about the actual catalyst for that day's decline, I cannot write a factual news narrative as requested.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 8.65999984741211,
+            "open_price": 9.75,
+            "pct_change": -11.179488744491186,
+            "volume": 121227
+          },
+          "search_query": "Bally's Corporation BALY stock drops November 23, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down November 23, 2026",
+            "summary": "I apologize, but the web search results provided do not contain sufficient information to explain why Bally's Corporation stock fell 11.2% on November 23, 2026. The search results mention stock price movements and technical indicators like the 50-day moving average, but they do not identify any specific catalysts such as analyst downgrades, earnings announcements, competitive developments, regulatory changes, or market events that occurred on that particular date. Without concrete information about what drove the decline, I cannot write a factual news narrative meeting your requirements.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
