@@ -31531,6 +31531,147 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-24",
+      "date_display": "November 24, 2026",
+      "benchmark": {
+        "current_price": 23541.109375,
+        "open_price": 22948.482421875,
+        "pct_change": 2.5824232828576714,
+        "volume": 8057063000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.389999389648438,
+            "open_price": 15.850000381469727,
+            "pct_change": 9.716081836686435,
+            "volume": 11903053
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 70.58000183105469,
+            "open_price": 67.37999725341797,
+            "pct_change": 4.7491907213967615,
+            "volume": 1162029
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.28499984741211,
+            "open_price": 29.200000762939453,
+            "pct_change": 0.2910927474376535,
+            "volume": 2535735
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 34.625,
+            "open_price": 34.08000183105469,
+            "pct_change": 1.5991729450222456,
+            "volume": 2635560
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.59630012512207,
+            "open_price": 17.642000198364258,
+            "pct_change": 5.409250175874581,
+            "volume": 1594975
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.46500015258789,
+            "open_price": 11.130000114440918,
+            "pct_change": 3.0098835103543067,
+            "volume": 1232250
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 8.859999656677246,
+            "open_price": 8.869999885559082,
+            "pct_change": -0.11274215344824232,
+            "volume": 76297
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "DKNG",
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.389999389648438,
+            "open_price": 15.850000381469727,
+            "pct_change": 9.716081836686435,
+            "volume": 11903053
+          },
+          "search_query": "DraftKings DKNG stock rises November 24, 2026",
+          "news": {
+            "search_query": "DraftKings DKNG stock up November 24, 2026",
+            "summary": "Based on the web search results provided, I cannot write a narrative explaining why DraftKings stock rose 9.7% on November 24, 2026, as the search results indicate the stock was actually experiencing significant losses on that date. According to the results, DraftKings extended an 8-day losing streak to a 20% loss on November 24, 2026, following a disappointing Q3 earnings miss in early November that caused a 23% drop and pushed the stock to a new 52-week low. The premise of a 9.7% gain on that date contradicts the available evidence showing the stock was down 54.3% year-to-date as it continued declining.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "FLUT",
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 70.58000183105469,
+            "open_price": 67.37999725341797,
+            "pct_change": 4.7491907213967615,
+            "volume": 1162029
+          },
+          "search_query": "Flutter Entertainment FLUT stock rises November 24, 2026",
+          "news": {
+            "search_query": "Flutter Entertainment FLUT stock up November 24, 2026",
+            "summary": "I cannot write an accurate news narrative explaining why Flutter Entertainment stock rose 4.7% on November 24, 2026, because the web search results provided do not contain information about such a price increase on that date. In fact, the results indicate the stock decreased by 0.18% on November 24, 2026, and had lost 64.9% year-to-date through that date. Without search results documenting the specific 4.7% rise and its catalysts, I cannot fabricate a factual narrative about an event that is not supported by the provided sources.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "PENN",
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.59630012512207,
+            "open_price": 17.642000198364258,
+            "pct_change": 5.409250175874581,
+            "volume": 1594975
+          },
+          "search_query": "Penn Entertainment PENN stock rises November 24, 2026",
+          "news": {
+            "search_query": "Penn Entertainment PENN stock up November 24, 2026",
+            "summary": "I apologize, but I cannot write a factual news narrative about Penn Entertainment stock rising 5.4% to $18.60 on November 24, 2026, because the web search results provided do not contain any information explaining why the stock moved on that specific date. The search results only show general company information, press releases about property openings, and references to third quarter 2026 earnings reported on November 5, 2026, but no specific catalysts or news from November 24, 2026. Without actual information about what drove the stock movement that day, I cannot create a factual narrative as requested.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "RSI",
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.46500015258789,
+            "open_price": 11.130000114440918,
+            "pct_change": 3.0098835103543067,
+            "volume": 1232250
+          },
+          "search_query": "Rush Street Interactive RSI stock rises November 24, 2026",
+          "news": {
+            "search_query": "Rush Street Interactive RSI stock up November 24, 2026",
+            "summary": "Rush Street Interactive (RSI) stock rose 3.0% to close at $11.47 on November 24, 2026, amid elevated implied volatility that climbed to 59.8% from 59.3% the previous day. The gaming stock traded near its 52-week low of $11.13, suggesting the gains came as investors positioned ahead of potential near-term catalysts following the company's late October third quarter earnings report and reiteration of full-year guidance.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
