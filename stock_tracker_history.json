@@ -31938,6 +31938,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-27",
+      "date_display": "November 27, 2026",
+      "benchmark": {
+        "current_price": 24129.5,
+        "open_price": 23958.4609375,
+        "pct_change": 0.713898371628238,
+        "volume": 5545100000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.829999923706055,
+            "open_price": 17.78499984741211,
+            "pct_change": 0.25302264087729676,
+            "volume": 6049200
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.43000030517578,
+            "open_price": 71.43000030517578,
+            "pct_change": 0.0,
+            "volume": 895500
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.389999389648438,
+            "open_price": 29.260000228881836,
+            "pct_change": 0.4442896778868872,
+            "volume": 1140900
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 35.290000915527344,
+            "open_price": 34.869998931884766,
+            "pct_change": 1.2044794852532463,
+            "volume": 1801200
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 19.360000610351562,
+            "open_price": 18.600000381469727,
+            "pct_change": 4.086022652123099,
+            "volume": 1753300
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 11.720000267028809,
+            "open_price": 11.770000457763672,
+            "pct_change": -0.42481044001899243,
+            "volume": 1197200
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.109999656677246,
+            "open_price": 9.3100004196167,
+            "pct_change": -2.148235810151417,
+            "volume": 33000
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "PENN",
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 19.360000610351562,
+            "open_price": 18.600000381469727,
+            "pct_change": 4.086022652123099,
+            "volume": 1753300
+          },
+          "search_query": "Penn Entertainment PENN stock rises November 27, 2026",
+          "news": {
+            "search_query": "Penn Entertainment PENN stock up November 27, 2026",
+            "summary": "Penn Entertainment stock rose 4.1% to close at $19.36 on November 27, 2026, though the specific catalyst for the gain was not immediately clear from available information. The gaming and entertainment company had recently opened its Hollywood Casino Aurora location near Chicago in June 2026, which may have contributed to investor optimism about growth prospects. The stock's movement occurred during a period when analysts and investors were evaluating the company's expansion efforts and casino operations performance.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.109999656677246,
+            "open_price": 9.3100004196167,
+            "pct_change": -2.148235810151417,
+            "volume": 33000
+          },
+          "search_query": "Bally's Corporation BALY stock drops November 27, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down November 27, 2026",
+            "summary": "Bally's Corporation (BALY) stock fell 2.1% to close at $9.11 on November 27, 2026, amid ongoing concerns following the September resignation of the company's CFO during a period marked by liquidity issues and a dispute with VGT. The decline came just over a week after the stock dropped 8.17% on November 19, reflecting continued investor uncertainty about the gaming company's financial stability. The company filed multiple SEC Form 8-Ks in November, including filings on November 23 and 27, suggesting significant corporate developments during the period.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
