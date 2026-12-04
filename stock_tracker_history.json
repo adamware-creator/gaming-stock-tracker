@@ -32248,6 +32248,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "date_display": "December 03, 2026",
+      "benchmark": {
+        "current_price": 24228.587890625,
+        "open_price": 24379.662109375,
+        "pct_change": -0.61967314424717,
+        "volume": 5325726000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.78499984741211,
+            "open_price": 17.8700008392334,
+            "pct_change": -0.4756630544452482,
+            "volume": 5000286
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 70.30000305175781,
+            "open_price": 70.72000122070312,
+            "pct_change": -0.5938888033027337,
+            "volume": 1249899
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.354999542236328,
+            "open_price": 29.280000686645508,
+            "pct_change": 0.2561436264754836,
+            "volume": 1061238
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.85499954223633,
+            "open_price": 33.56999969482422,
+            "pct_change": -2.129878341041893,
+            "volume": 1649363
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.44499969482422,
+            "open_price": 18.420000076293945,
+            "pct_change": 0.1357199697433622,
+            "volume": 842909
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.890000343322754,
+            "open_price": 12.819999694824219,
+            "pct_change": 0.5460269123625355,
+            "volume": 2017501
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.755000114440918,
+            "open_price": 9.329999923706055,
+            "pct_change": 4.555200366668868,
+            "volume": 28144
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.85499954223633,
+            "open_price": 33.56999969482422,
+            "pct_change": -2.129878341041893,
+            "volume": 1649363
+          },
+          "search_query": "MGM Resorts MGM stock drops December 03, 2026",
+          "news": {
+            "search_query": "MGM Resorts MGM stock down December 03, 2026",
+            "summary": "I apologize, but I cannot write a factual news narrative about MGM Resorts stock falling 2.1% to close at $32.85 on December 03, 2026, because the search results provided do not contain information explaining why the stock fell on that date. The search results mention MGM was down 17% year-to-date in 2026 following a collapsed Diller deal in October, but they do not provide specific catalysts for the December 3rd decline. Without credible sources identifying the actual reasons for that day's stock movement, I cannot fabricate a narrative that would meet the factual accuracy requirement.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.755000114440918,
+            "open_price": 9.329999923706055,
+            "pct_change": 4.555200366668868,
+            "volume": 28144
+          },
+          "search_query": "Bally's Corporation BALY stock rises December 03, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock up December 03, 2026",
+            "summary": "I apologize, but the web search results provided do not contain sufficient information to explain why Bally's Corporation (BALY) stock rose 4.6% on December 03, 2026. The search results only show basic stock information, investor relations pages, casino promotions, and unrelated luxury goods content, but do not include any news about analyst actions, earnings reports, competitive developments, regulatory changes, or market events that would have served as catalysts for the stock movement on that specific date.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
