@@ -32357,6 +32357,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "date_display": "December 04, 2026",
+      "benchmark": {
+        "current_price": 24186.779296875,
+        "open_price": 24379.66015625,
+        "pct_change": -0.7911548320970044,
+        "volume": 8907170000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.65999984741211,
+            "open_price": 17.8700008392334,
+            "pct_change": -1.1751593842135368,
+            "volume": 8584500
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 69.94999694824219,
+            "open_price": 70.72000122070312,
+            "pct_change": -1.0888069275591592,
+            "volume": 2081700
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.3700008392334,
+            "open_price": 29.280000686645508,
+            "pct_change": 0.30737756310552045,
+            "volume": 2203000
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.77000045776367,
+            "open_price": 33.56999969482422,
+            "pct_change": -2.383077880051008,
+            "volume": 3697400
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.579999923706055,
+            "open_price": 18.420000076293945,
+            "pct_change": 0.8686202320814589,
+            "volume": 1948900
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.890000343322754,
+            "open_price": 12.819999694824219,
+            "pct_change": 0.5460269123625355,
+            "volume": 3801000
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.720000267028809,
+            "open_price": 9.329999923706055,
+            "pct_change": 4.180068022635506,
+            "volume": 54600
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.77000045776367,
+            "open_price": 33.56999969482422,
+            "pct_change": -2.383077880051008,
+            "volume": 3697400
+          },
+          "search_query": "MGM Resorts MGM stock drops December 04, 2026",
+          "news": {
+            "search_query": "MGM Resorts MGM stock down December 04, 2026",
+            "summary": "MGM Resorts stock fell 2.4% on December 4, 2026, closing at $32.77, though no specific catalyst for the decline was evident in available reports. The drop occurred several months after shares had tumbled in September 2026 when Barry Diller's IAC withdrew its $18 billion acquisition bid for the company. The stock continued to face pressure from the collapsed deal and broader market conditions affecting the casino and hospitality sector.",
+            "needs_manual_lookup": false
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 9.720000267028809,
+            "open_price": 9.329999923706055,
+            "pct_change": 4.180068022635506,
+            "volume": 54600
+          },
+          "search_query": "Bally's Corporation BALY stock rises December 04, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock up December 04, 2026",
+            "summary": "Based on the limited information available in the search results, Bally's Corporation (BALY) stock rose 4.2% on December 4, 2026, to close at $9.72, contributing to a strong year-to-date return of 41.86%. The specific catalyst for the single-day gain was not disclosed in the available search results, though the stock continued its broader 2026 recovery trajectory that significantly outpaced the S&P 500 benchmark.",
+            "needs_manual_lookup": false
+          }
+        }
+      ]
     }
   ]
 }
