@@ -32466,6 +32466,163 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "date_display": "December 07, 2026",
+      "benchmark": {
+        "current_price": 24026.10546875,
+        "open_price": 23899.271484375,
+        "pct_change": 0.5307023038669703,
+        "volume": 7742125000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.75,
+            "open_price": 17.40999984741211,
+            "pct_change": 1.9529015253749678,
+            "volume": 5166612
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.23999786376953,
+            "open_price": 69.70500183105469,
+            "pct_change": 2.202131830417625,
+            "volume": 1295845
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.549999237060547,
+            "open_price": 29.399999618530273,
+            "pct_change": 0.5102027907365396,
+            "volume": 2106639
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 33.709999084472656,
+            "open_price": 32.84000015258789,
+            "pct_change": 2.649205017790498,
+            "volume": 3355570
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 19.0,
+            "open_price": 18.34000015258789,
+            "pct_change": 3.598690523014959,
+            "volume": 2518595
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.619999885559082,
+            "open_price": 13.0600004196167,
+            "pct_change": -3.3690698309375002,
+            "volume": 2734989
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.96999979019165,
+            "open_price": 8.899999618530273,
+            "pct_change": -10.449436721348997,
+            "volume": 81135
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "FLUT",
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.23999786376953,
+            "open_price": 69.70500183105469,
+            "pct_change": 2.202131830417625,
+            "volume": 1295845
+          },
+          "search_query": "Flutter Entertainment FLUT stock rises December 07, 2026",
+          "news": {
+            "search_query": "Flutter Entertainment FLUT stock up December 07, 2026",
+            "summary": "Flutter Entertainment rose 2.2% on December 07, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 33.709999084472656,
+            "open_price": 32.84000015258789,
+            "pct_change": 2.649205017790498,
+            "volume": 3355570
+          },
+          "search_query": "MGM Resorts MGM stock rises December 07, 2026",
+          "news": {
+            "search_query": "MGM Resorts MGM stock up December 07, 2026",
+            "summary": "MGM Resorts rose 2.6% on December 07, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "PENN",
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 19.0,
+            "open_price": 18.34000015258789,
+            "pct_change": 3.598690523014959,
+            "volume": 2518595
+          },
+          "search_query": "Penn Entertainment PENN stock rises December 07, 2026",
+          "news": {
+            "search_query": "Penn Entertainment PENN stock up December 07, 2026",
+            "summary": "Penn Entertainment rose 3.6% on December 07, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "RSI",
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.619999885559082,
+            "open_price": 13.0600004196167,
+            "pct_change": -3.3690698309375002,
+            "volume": 2734989
+          },
+          "search_query": "Rush Street Interactive RSI stock drops December 07, 2026",
+          "news": {
+            "search_query": "Rush Street Interactive RSI stock down December 07, 2026",
+            "summary": "Rush Street Interactive fell 3.4% on December 07, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.96999979019165,
+            "open_price": 8.899999618530273,
+            "pct_change": -10.449436721348997,
+            "volume": 81135
+          },
+          "search_query": "Bally's Corporation BALY stock drops December 07, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down December 07, 2026",
+            "summary": "Bally's Corporation fell 10.4% on December 07, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
