@@ -32808,6 +32808,99 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "date_display": "December 11, 2026",
+      "benchmark": {
+        "current_price": 23587.9609375,
+        "open_price": 23358.509765625,
+        "pct_change": 0.9823022708951511,
+        "volume": 9732739000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 16.540000915527344,
+            "open_price": 16.700000762939453,
+            "pct_change": -0.958082874865372,
+            "volume": 13795100
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 68.0,
+            "open_price": 67.75,
+            "pct_change": 0.36900369003690037,
+            "volume": 1572500
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.3700008392334,
+            "open_price": 29.440000534057617,
+            "pct_change": -0.23777069821462712,
+            "volume": 2317700
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 33.2599983215332,
+            "open_price": 33.130001068115234,
+            "pct_change": 0.3923852979983145,
+            "volume": 3773700
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.90999984741211,
+            "open_price": 18.829999923706055,
+            "pct_change": 0.42485355300155186,
+            "volume": 1969100
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.800000190734863,
+            "open_price": 12.779999732971191,
+            "pct_change": 0.15649810783698676,
+            "volume": 2536300
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.730000019073486,
+            "open_price": 7.889999866485596,
+            "pct_change": -2.0278814970801426,
+            "volume": 146700
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.730000019073486,
+            "open_price": 7.889999866485596,
+            "pct_change": -2.0278814970801426,
+            "volume": 146700
+          },
+          "search_query": "Bally's Corporation BALY stock drops December 11, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down December 11, 2026",
+            "summary": "Bally's Corporation fell 2.0% on December 11, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
