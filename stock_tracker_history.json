@@ -32994,6 +32994,82 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "date_display": "December 15, 2026",
+      "benchmark": {
+        "current_price": 23106.427734375,
+        "open_price": 23525.234375,
+        "pct_change": -1.7802442855577287,
+        "volume": 8690359000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 17170138
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 1983376
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 4505725
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 2441962
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 2469957
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 2469752
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": NaN,
+            "open_price": NaN,
+            "pct_change": NaN,
+            "volume": 93317
+          }
+        }
+      },
+      "material_changes": []
     }
   ]
 }
