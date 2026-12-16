@@ -32999,77 +32999,110 @@
       "date": "2026-12-15",
       "date_display": "December 15, 2026",
       "benchmark": {
-        "current_price": 23106.427734375,
-        "open_price": 23525.234375,
-        "pct_change": -1.7802442855577287,
-        "volume": 8690359000
+        "current_price": 23497.412109375,
+        "open_price": 23349.53515625,
+        "pct_change": 0.6333186169893305,
+        "volume": 6030566000
       },
       "companies": {
         "DKNG": {
           "name": "DraftKings",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 17170138
+            "current_price": 15.770000457763672,
+            "open_price": 15.9350004196167,
+            "pct_change": -1.0354562755449004,
+            "volume": 5411779
           }
         },
         "FLUT": {
           "name": "Flutter Entertainment",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 1983376
+            "current_price": 67.68000030517578,
+            "open_price": 69.52999877929688,
+            "pct_change": -2.6607198426586853,
+            "volume": 668731
           }
         },
         "CZR": {
           "name": "Caesars Entertainment",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 4505725
+            "current_price": 29.434999465942383,
+            "open_price": 29.510000228881836,
+            "pct_change": -0.2541537185962095,
+            "volume": 1453410
           }
         },
         "MGM": {
           "name": "MGM Resorts",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 2441962
+            "current_price": 32.584999084472656,
+            "open_price": 32.380001068115234,
+            "pct_change": 0.6331007090647831,
+            "volume": 2532682
           }
         },
         "PENN": {
           "name": "Penn Entertainment",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 2469957
+            "current_price": 18.03499984741211,
+            "open_price": 18.302000045776367,
+            "pct_change": -1.4588580357143788,
+            "volume": 1046842
           }
         },
         "RSI": {
           "name": "Rush Street Interactive",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 2469752
+            "current_price": 12.899999618530273,
+            "open_price": 12.819999694824219,
+            "pct_change": 0.624024380736552,
+            "volume": 1258838
           }
         },
         "BALY": {
           "name": "Bally's Corporation",
           "data": {
-            "current_price": NaN,
-            "open_price": NaN,
-            "pct_change": NaN,
-            "volume": 93317
+            "current_price": 5.554999828338623,
+            "open_price": 5.78000020980835,
+            "pct_change": -3.8927400225334425,
+            "volume": 64080
           }
         }
       },
-      "material_changes": []
+      "material_changes": [
+        {
+          "ticker": "FLUT",
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 67.68000030517578,
+            "open_price": 69.52999877929688,
+            "pct_change": -2.6607198426586853,
+            "volume": 668731
+          },
+          "search_query": "Flutter Entertainment FLUT stock drops December 15, 2026",
+          "news": {
+            "search_query": "Flutter Entertainment FLUT stock down December 15, 2026",
+            "summary": "Flutter Entertainment fell 2.7% on December 15, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 5.554999828338623,
+            "open_price": 5.78000020980835,
+            "pct_change": -3.8927400225334425,
+            "volume": 64080
+          },
+          "search_query": "Bally's Corporation BALY stock drops December 15, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down December 15, 2026",
+            "summary": "Bally's Corporation fell 3.9% on December 15, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
