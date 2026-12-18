@@ -33276,6 +33276,131 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "date_display": "December 17, 2026",
+      "benchmark": {
+        "current_price": 24742.283203125,
+        "open_price": 24399.76953125,
+        "pct_change": 1.4037578159757849,
+        "volume": 3658954000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.200000762939453,
+            "open_price": 16.834999084472656,
+            "pct_change": 2.168112256112013,
+            "volume": 4597282
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.80000305175781,
+            "open_price": 69.08000183105469,
+            "pct_change": 3.9374654727938316,
+            "volume": 377836
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.575000762939453,
+            "open_price": 29.56999969482422,
+            "pct_change": 0.016912641754642074,
+            "volume": 381663
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 34.025001525878906,
+            "open_price": 34.09000015258789,
+            "pct_change": -0.1906677219655281,
+            "volume": 932878
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 18.299999237060547,
+            "open_price": 18.3700008392334,
+            "pct_change": -0.3810647739511634,
+            "volume": 720442
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 13.114999771118164,
+            "open_price": 13.149999618530273,
+            "pct_change": -0.2661585431743243,
+            "volume": 880063
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.199999809265137,
+            "open_price": 6.610000133514404,
+            "pct_change": 8.925864808372424,
+            "volume": 62532
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "DKNG",
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.200000762939453,
+            "open_price": 16.834999084472656,
+            "pct_change": 2.168112256112013,
+            "volume": 4597282
+          },
+          "search_query": "DraftKings DKNG stock rises December 17, 2026",
+          "news": {
+            "search_query": "DraftKings DKNG stock up December 17, 2026",
+            "summary": "DraftKings rose 2.2% on December 17, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "FLUT",
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.80000305175781,
+            "open_price": 69.08000183105469,
+            "pct_change": 3.9374654727938316,
+            "volume": 377836
+          },
+          "search_query": "Flutter Entertainment FLUT stock rises December 17, 2026",
+          "news": {
+            "search_query": "Flutter Entertainment FLUT stock up December 17, 2026",
+            "summary": "Flutter Entertainment rose 3.9% on December 17, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.199999809265137,
+            "open_price": 6.610000133514404,
+            "pct_change": 8.925864808372424,
+            "volume": 62532
+          },
+          "search_query": "Bally's Corporation BALY stock rises December 17, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock up December 17, 2026",
+            "summary": "Bally's Corporation rose 8.9% on December 17, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
