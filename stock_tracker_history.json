@@ -33510,6 +33510,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "date_display": "December 21, 2026",
+      "benchmark": {
+        "current_price": 24625.20703125,
+        "open_price": 24737.40625,
+        "pct_change": -0.45356096599658663,
+        "volume": 3575127000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.15999984741211,
+            "open_price": 17.219999313354492,
+            "pct_change": -0.348428968262803,
+            "volume": 2372130
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.98500061035156,
+            "open_price": 72.11000061035156,
+            "pct_change": -0.17334627505474734,
+            "volume": 329064
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.514999389648438,
+            "open_price": 29.549999237060547,
+            "pct_change": -0.11844280309900593,
+            "volume": 728228
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 32.625,
+            "open_price": 33.06999969482422,
+            "pct_change": -1.3456295703984105,
+            "volume": 798053
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 17.979999542236328,
+            "open_price": 18.420000076293945,
+            "pct_change": -2.3887108156089876,
+            "volume": 531759
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 13.164999961853027,
+            "open_price": 13.399999618530273,
+            "pct_change": -1.7537288310984378,
+            "volume": 887163
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 6.841000080108643,
+            "open_price": 7.21999979019165,
+            "pct_change": -5.2493036162948075,
+            "volume": 29839
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "PENN",
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 17.979999542236328,
+            "open_price": 18.420000076293945,
+            "pct_change": -2.3887108156089876,
+            "volume": 531759
+          },
+          "search_query": "Penn Entertainment PENN stock drops December 21, 2026",
+          "news": {
+            "search_query": "Penn Entertainment PENN stock down December 21, 2026",
+            "summary": "Penn Entertainment fell 2.4% on December 21, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 6.841000080108643,
+            "open_price": 7.21999979019165,
+            "pct_change": -5.2493036162948075,
+            "volume": 29839
+          },
+          "search_query": "Bally's Corporation BALY stock drops December 21, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock down December 21, 2026",
+            "summary": "Bally's Corporation fell 5.2% on December 21, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
