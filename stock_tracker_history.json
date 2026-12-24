@@ -33712,6 +33712,115 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "date_display": "December 23, 2026",
+      "benchmark": {
+        "current_price": 25194.447265625,
+        "open_price": 25111.048828125,
+        "pct_change": 0.33211849521232134,
+        "volume": 4850717000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.655000686645508,
+            "open_price": 17.281299591064453,
+            "pct_change": 2.1624594470561824,
+            "volume": 3675532
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 73.56999969482422,
+            "open_price": 72.7300033569336,
+            "pct_change": 1.154951600604519,
+            "volume": 348394
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.665000915527344,
+            "open_price": 29.549999237060547,
+            "pct_change": 0.3891765869237855,
+            "volume": 922096
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 33.45000076293945,
+            "open_price": 33.0,
+            "pct_change": 1.3636386755741003,
+            "volume": 779427
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 17.514999389648438,
+            "open_price": 17.6200008392334,
+            "pct_change": -0.5959219329386212,
+            "volume": 859147
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.984999656677246,
+            "open_price": 13.050000190734863,
+            "pct_change": -0.498088376303364,
+            "volume": 508695
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.059999942779541,
+            "open_price": 6.920000076293945,
+            "pct_change": 2.023119435579163,
+            "volume": 41200
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "DKNG",
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.655000686645508,
+            "open_price": 17.281299591064453,
+            "pct_change": 2.1624594470561824,
+            "volume": 3675532
+          },
+          "search_query": "DraftKings DKNG stock rises December 23, 2026",
+          "news": {
+            "search_query": "DraftKings DKNG stock up December 23, 2026",
+            "summary": "DraftKings rose 2.2% on December 23, 2026.",
+            "needs_manual_lookup": true
+          }
+        },
+        {
+          "ticker": "BALY",
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.059999942779541,
+            "open_price": 6.920000076293945,
+            "pct_change": 2.023119435579163,
+            "volume": 41200
+          },
+          "search_query": "Bally's Corporation BALY stock rises December 23, 2026",
+          "news": {
+            "search_query": "Bally's Corporation BALY stock up December 23, 2026",
+            "summary": "Bally's Corporation rose 2.0% on December 23, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
