@@ -34273,6 +34273,82 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "date_display": "December 30, 2026",
+      "benchmark": {
+        "current_price": 24344.49609375,
+        "open_price": 24691.87890625,
+        "pct_change": -1.4068707116981307,
+        "volume": 3155574000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.149999618530273,
+            "open_price": 17.200000762939453,
+            "pct_change": -0.29070431506559175,
+            "volume": 3727558
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.30999755859375,
+            "open_price": 70.5,
+            "pct_change": 1.1489327072251774,
+            "volume": 317239
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.709999084472656,
+            "open_price": 29.719999313354492,
+            "pct_change": -0.03364814640941933,
+            "volume": 793466
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 31.730100631713867,
+            "open_price": 32.0,
+            "pct_change": -0.843435525894165,
+            "volume": 947228
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 16.954999923706055,
+            "open_price": 16.950000762939453,
+            "pct_change": 0.029493572516716585,
+            "volume": 728754
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.725000381469727,
+            "open_price": 12.65999984741211,
+            "pct_change": 0.5134323447160567,
+            "volume": 430979
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 7.980000019073486,
+            "open_price": 8.125,
+            "pct_change": -1.7846151498647835,
+            "volume": 46228
+          }
+        }
+      },
+      "material_changes": []
     }
   ]
 }
