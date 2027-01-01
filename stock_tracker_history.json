@@ -34349,6 +34349,99 @@
         }
       },
       "material_changes": []
+    },
+    {
+      "date": "2026-12-31",
+      "date_display": "December 31, 2026",
+      "benchmark": {
+        "current_price": 24493.169921875,
+        "open_price": 24691.880859375,
+        "pct_change": -0.8047622561914053,
+        "volume": 6931840000
+      },
+      "companies": {
+        "DKNG": {
+          "name": "DraftKings",
+          "data": {
+            "current_price": 17.420000076293945,
+            "open_price": 17.170000076293945,
+            "pct_change": 1.4560279492669703,
+            "volume": 8620100
+          }
+        },
+        "FLUT": {
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.95999908447266,
+            "open_price": 70.5,
+            "pct_change": 2.070920687195257,
+            "volume": 1006100
+          }
+        },
+        "CZR": {
+          "name": "Caesars Entertainment",
+          "data": {
+            "current_price": 29.760000228881836,
+            "open_price": 29.719999313354492,
+            "pct_change": 0.13459258563767731,
+            "volume": 1606400
+          }
+        },
+        "MGM": {
+          "name": "MGM Resorts",
+          "data": {
+            "current_price": 31.790000915527344,
+            "open_price": 32.0,
+            "pct_change": -0.6562471389770508,
+            "volume": 2500900
+          }
+        },
+        "PENN": {
+          "name": "Penn Entertainment",
+          "data": {
+            "current_price": 17.09000015258789,
+            "open_price": 16.950000762939453,
+            "pct_change": 0.825955063993513,
+            "volume": 1858800
+          }
+        },
+        "RSI": {
+          "name": "Rush Street Interactive",
+          "data": {
+            "current_price": 12.770000457763672,
+            "open_price": 12.65999984741211,
+            "pct_change": 0.8688831886048423,
+            "volume": 1697400
+          }
+        },
+        "BALY": {
+          "name": "Bally's Corporation",
+          "data": {
+            "current_price": 8.0600004196167,
+            "open_price": 8.125,
+            "pct_change": -0.7999948354867787,
+            "volume": 99900
+          }
+        }
+      },
+      "material_changes": [
+        {
+          "ticker": "FLUT",
+          "name": "Flutter Entertainment",
+          "data": {
+            "current_price": 71.95999908447266,
+            "open_price": 70.5,
+            "pct_change": 2.070920687195257,
+            "volume": 1006100
+          },
+          "search_query": "Flutter Entertainment FLUT stock rises December 31, 2026",
+          "news": {
+            "search_query": "Flutter Entertainment FLUT stock up December 31, 2026",
+            "summary": "Flutter Entertainment rose 2.1% on December 31, 2026.",
+            "needs_manual_lookup": true
+          }
+        }
+      ]
     }
   ]
 }
